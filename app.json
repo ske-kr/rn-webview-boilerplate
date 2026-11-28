@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "RN WebView Boilerplate",
+    "slug": "rn-webview-boilerplate",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "rnwebview",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.boilerplate.rnwebview"
+    },
+    "android": {
+      "package": "com.boilerplate.rnwebview",
+      "adaptiveIcon": {
+        "backgroundColor": "#09090B"
+      }
+    },
+    "plugins": ["expo-router", "expo-secure-store"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
